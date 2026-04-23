@@ -1,0 +1,29 @@
+{
+  "name": "cicd-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js",
+  "test": "jest --forceExit"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahamiftikhar/mahamiftikhar-code.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mahamiftikhar/mahamiftikhar-code/issues"
+  },
+  "homepage": "https://github.com/mahamiftikhar/mahamiftikhar-code#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2"
+  }
+}
